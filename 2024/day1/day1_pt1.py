@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 """
 Advent of Code 2024 - Day 1 Part 1
 This module calculates the total distance between corresponding pairs of numbers
